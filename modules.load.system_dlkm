@@ -29,6 +29,9 @@ ieee802154_6lowpan.ko
 ieee802154_socket.ko
 kheaders.ko
 l2tp_core.ko
+l2tp_netlink.ko
+l2tp_ip.ko
+l2tp_ip6.ko
 l2tp_ppp.ko
 libarc4.ko
 mac802154.ko
@@ -44,8 +47,11 @@ nhc_routing.ko
 nhc_udp.ko
 ppp_deflate.ko
 ppp_generic.ko
+ppp_async.ko
+ppp_synctty.ko
 ppp_mppe.ko
 pppox.ko
+pppoe.ko
 pps_core.ko
 pptp.ko
 ptp_kvm.ko
